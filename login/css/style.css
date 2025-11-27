@@ -59,37 +59,41 @@ a:hover{
     display: flex;
     align-items: center;
     justify-content: center;
-    background-color: var(--primary-color);
+    background: linear-gradient(to bottom right,
+    #00b347 0%,
+    #00b347 35%,
+    #fff300 50%,
+    #0000ff 85%);
     width: 140px;
     height: 70px;
     border-radius: 0 0 20px 20px;
-    border: solid green 4px;
+    border: 3px solid white;
 }
 .login-header span{
     font-size: 30px;
-    color: rgb(25, 42, 236)
+    color: rgb(0, 0, 0)
 }
 .login-header::before{
     content: "";
     position: absolute;
     top: 0;
     left: -30px;
-    width: 30px;
+    width: 27px;
     height: 30px;
     border-top-right-radius: 50%;
     background: transparent;
-    box-shadow: 15px 0 0 0 var(--primary-color);
+    box-shadow: 3px 0 0 0 var(--second-color);
 }
 .login-header::after{
     content: "";
     position: absolute;
     top: 0;
     right: -30px;
-    width: 30px;
+    width: 27px;
     height: 30px;
     border-top-left-radius: 50%;
     background: transparent;
-    box-shadow: -15px 0 0 0 var(--primary-color);
+    box-shadow: -3px 0 0 0 var(--second-color);
 }
 .input_box{
     position: relative;
@@ -142,10 +146,14 @@ a:hover{
 .input-submit{
     width: 100%;
     height: 55px;
-    background: #ffee00;
-    border: 4px solid green;
-    color: blue;
+    background: linear-gradient(to bottom right,
+    #00b347 0%,
+    #00b347 35%,
+    #fff300 50%,
+    #0000ff 85%);
+    color: black;
     font-size: 30px;
+    border: 3px solid black;
     border-radius: 30px;
     cursor: pointer;
     transition: .3s;
